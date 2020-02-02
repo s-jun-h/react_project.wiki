@@ -1,6 +1,3 @@
-OAuth 2.0 Flow
-===
-
 1."Sign Up" 클릭하여 회원등록으로 이동
 ---
 ![](https://github.com/ElfCony/react_project/blob/master/OAuth2.0%20Flow%20(0).PNG)
